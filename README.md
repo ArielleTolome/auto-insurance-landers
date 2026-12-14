@@ -2,6 +2,14 @@
 
 Three self-contained, mobile-first auto insurance landing page styles wired to the example phone number **1-800-123-1234** (`tel:+18001231234`).
 
+## Live demo
+
+Hosted on the pigeonfi server: **https://auto-insurance.pfsend.com/**
+
+- Click-to-call: https://auto-insurance.pfsend.com/click-to-call.html
+- Quiz funnel: https://auto-insurance.pfsend.com/quiz.html
+- Chatbot lander: https://auto-insurance.pfsend.com/chatbot.html
+
 ## Pages
 
 - `index.html` — hub page linking to all three styles
